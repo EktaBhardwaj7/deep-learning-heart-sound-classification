@@ -181,3 +181,9 @@ hsd/
 scripts/        verify.sh, check_data.py, make_synthetic.py, run_seeds.sh, run_ablation.sh, run_experiment.sh
 tests/          27 tests: config, labels, splits, metrics, models, audio, resume, export parity, device features
 ```
+## Project Goals
+
+- Detect heart murmurs using deep learning.
+- Analyze heart sound recordings.
+- Support early cardiovascular screening research.
+- Improve model interpretability and reliability.
