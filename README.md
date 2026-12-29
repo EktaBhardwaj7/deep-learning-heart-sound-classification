@@ -187,3 +187,20 @@ tests/          27 tests: config, labels, splits, metrics, models, audio, resume
 - Analyze heart sound recordings.
 - Support early cardiovascular screening research.
 - Improve model interpretability and reliability.
+
+## Technology Stack
+
+This project uses the following technologies:
+
+- Python for model development
+- PyTorch for deep learning
+- NumPy for numerical computations
+- Audio signal processing for heart sound analysis
+- ONNX for model deployment
+
+## Research Applications
+
+- Automated heart sound classification
+- Heart murmur detection
+- Explainable AI for medical screening
+- Deep learning for healthcare research
